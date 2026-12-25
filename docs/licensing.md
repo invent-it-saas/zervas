@@ -7,7 +7,8 @@
 | Pro | unlimited, 1 admin | commercial | €59.99/month, €599/year |
 | Enterprise | unlimited, several admins | commercial | coming soon |
 
-All plans include all modules and updates.
+All plans include all modules and updates. The hosting panel API (API keys for your own panels and scripts) is part
+of Enterprise only; without Enterprise the app shows existing API clients and lets you revoke and delete them.
 
 ## Buying
 

@@ -74,7 +74,7 @@ Die vollständige Liste steht in [docs/modules.md](docs/modules.md).
 - **Container, Node.js und Virtualisierung:** Docker Engine mit Compose-Stacks und Portainer CE über SSH-Tunnel; Node.js 26 LTS und PM2; Proxmox VE 9 (VMs, Container, Snapshots, vzdump-Backups, Konsole); Proxmox Backup Server 4 (Datastores, GC-, Prune- und Verify-Zeitpläne, Pull-Sync); Calagopus (experimentell)
 - **Sicherheit:** Sicherheitsberater mit Ein-Klick-Lösung, CVE-Abgleich (Debian Security Tracker, Canonical OVAL, CVSS, EPSS, CISA KEV) auch für Docker-Images, SSH-Härtung und Firewall mit automatischem Zurücksetzen nach 120 Sekunden, nftables, fail2ban
 - **Backup und Monitoring:** restic, borgmatic oder kopia mit Restore-Test; Prüfungen jede Minute, Alarme an Prometheus, CheckMK, Webhook, Pushover, Teams oder E-Mail; Exporter, zentrales Prometheus und Grafana
-- **Werkzeuge:** Terminal mit Tabs, Dateimanager per SFTP, optionaler KI-Assistent mit eigenem Schlüssel (Anthropic, Mistral oder selbst betriebener OpenAI-kompatibler Endpunkt), API für eigene Hosting-Panels, Tresor mit PIN, Passphrase oder Windows Hello
+- **Werkzeuge:** Terminal mit Tabs, Dateimanager per SFTP, optionaler KI-Assistent mit eigenem Schlüssel (Anthropic, Mistral oder selbst betriebener OpenAI-kompatibler Endpunkt), API für eigene Hosting-Panels (Enterprise), Tresor mit PIN, Passphrase oder Windows Hello
 
 ## So funktioniert es
 
@@ -121,6 +121,7 @@ Jedes Release hat eine Datei `SHA256SUMS`. Wie du einen Download und die Schlüs
 | Server | 2 | 10 | unbegrenzt | unbegrenzt |
 | Gewerbliche Nutzung | – | ja | ja | ja |
 | Alle Module und Updates | ja | ja | ja | ja |
+| Hoster-API | – | – | – | ja |
 | Preis (EUR, inkl. USt.) | **0 €** | **19,99 €**/Monat · **199 €**/Jahr · **449 €** einmalig | **59,99 €**/Monat · **599 €**/Jahr | demnächst |
 
 Gekauft wird in der App unter **Einstellungen › Lizenz**. Den Bezahlvorgang wickelt Paddle.com als unser Wiederverkäufer

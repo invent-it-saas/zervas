@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 – 2026-12-25
+
+- The hosting panel API is part of Enterprise: without an Enterprise license the app no longer creates API clients,
+  changes their rights or rotates their keys. Existing clients can still be viewed, revoked and deleted.
+
 ## 1.0.0 – 2026-12-25
 
 First public release.

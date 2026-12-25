@@ -61,7 +61,7 @@ sha256sum --ignore-missing -c SHA256SUMS
 Windows (PowerShell), then compare with the line in `SHA256SUMS`:
 
 ```powershell
-Get-FileHash .\Zervas_1.0.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Zervas_1.0.1_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Removing Zervas

@@ -157,7 +157,7 @@ The complete list is in [docs/modules.md](docs/modules.md).
 
 - Terminal with tabs and a file manager over SFTP, on the same SSH connection
 - **AI assistant (optional)** with your own key for Anthropic (Claude), Mistral or a self-hosted OpenAI-compatible endpoint; reads terminal output only when you allow it and redacts passwords, keys and tokens before sending
-- **Hosting panel API**: API keys for your own panels or scripts, with rights enforced on the server and an audit log
+- **Hosting panel API** (Enterprise): API keys for your own panels or scripts, with rights enforced on the server and an audit log
 - Encrypted vault for connections and keys, unlocked with PIN, passphrase or Windows Hello
 </details>
 
@@ -215,6 +215,7 @@ Every release has a `SHA256SUMS` file. How to check a download and the key finge
 | Servers | 2 | 10 | unlimited | unlimited |
 | Commercial use | – | yes | yes | yes |
 | All modules and updates | yes | yes | yes | yes |
+| Hosting panel API | – | – | – | yes |
 | Price (EUR, incl. VAT) | **€0** | **€19.99**/month · **€199**/year · **€449** lifetime | **€59.99**/month · **€599**/year | coming soon |
 
 You buy in the app under **Settings › License**. The checkout is run by Paddle.com, our reseller and Merchant of Record.
