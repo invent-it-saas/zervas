@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Zervas does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Never post private keys, passwords, tokens or complete server logs.** Remove host names and IP addresses you do not want to share.
+  - type: input
+    id: version
+    attributes:
+      label: Zervas version
+      description: Settings › Help and legal
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Your computer
+      options: [Windows (Microsoft Store), Windows (setup), Linux (apt / .deb), Linux (AppImage)]
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: Server system
+      options: [Debian 12, Debian 13, Ubuntu 24.04, Ubuntu 22.04 (release upgrade), not server related]
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module
+      placeholder: "nginx, websites, mail, ..."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ...\n3. ..."
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: The message shown in the app, or the relevant lines of the plan or history. Redact secrets.
+      render: text
