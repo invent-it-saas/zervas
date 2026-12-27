@@ -86,6 +86,7 @@ The complete list is in [docs/modules.md](docs/modules.md).
 - **Fleet overview** with live load, RAM, disk, pending updates, failed units, shortest certificate lifetime, drift and `zervasd` version; servers in groups
 - **Insights** across all servers: failed units and modules, full disks, pending security updates, reboots required, hand-made changes
 - **Patch rollout** in waves; the first failed job or red health check stops the rollout
+- **Update Zervas on all servers**: `zervasd` and modules in waves, canaries first; the first failed update stops it
 - **Release upgrade** from Debian 12 to 13 or Ubuntu 22.04 to 24.04, only after backup, snapshot and pre-checks are confirmed
 - **Take over existing servers**: a read-only scan, then you decide per site, database and service what Zervas manages; servers run by another hosting panel stay read-only
 - **Drift detection, history and rollback**: every change is recorded on the server with who, what and when

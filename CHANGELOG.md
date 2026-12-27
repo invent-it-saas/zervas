@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 – 2026-12-27
+
+- **Update Zervas on all servers.** One button in the fleet overview updates `zervasd` and every module with a newer
+  version on all servers (or one group): canaries first, then the rest in waves with a pause in between. The first
+  failed update stops the rollout; the failed module is rolled back on its server. A module that had failed before the
+  update does not stop the rollout. Servers in read-only mode get the new `zervasd` only. Servers above the license
+  limit are listed but left out.
+- The patch rollout can also cover all servers at once instead of one group.
+- Module configuration: the update filter shows a card for every update it counts, including modules with their own
+  page, which lead to the module management.
+- License: a check that the license service refuses without a known reason (for example a blocked request on the
+  way) no longer removes the license from the computer. It counts as "not reachable", and the 14-day offline limit
+  applies.
+
 ## 1.1.0 – 2026-12-27
 
 - **Sandbox for PHP-FPM and nginx, on by default.** A read-only system for the service, no new privileges, limited

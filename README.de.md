@@ -67,7 +67,7 @@ und übernehmen ab dann deine Konfiguration. Zervas macht es umgekehrt.
 51 signierte Module für Debian 12, Debian 13 und Ubuntu 24.04. Installiert wird nur, was ein Server braucht.
 Die vollständige Liste steht in [docs/modules.md](docs/modules.md).
 
-- **Flotte und Betrieb:** Übersicht aller Server mit Live-Werten, Drift und `zervasd`-Version, Gruppen, Auffälligkeiten über alle Server, Patch-Rollout in Wellen, Release-Upgrade (Debian 12 auf 13, Ubuntu 22.04 auf 24.04), Übernahme bestehender Server, Verlauf und Rollback, Paketquellen (APT)
+- **Flotte und Betrieb:** Übersicht aller Server mit Live-Werten, Drift und `zervasd`-Version, Gruppen, Auffälligkeiten über alle Server, Patch-Rollout in Wellen, Zervas-Update (zervasd und Module) auf allen Servern in Wellen, Release-Upgrade (Debian 12 auf 13, Ubuntu 22.04 auf 24.04), Übernahme bestehender Server, Verlauf und Rollback, Paketquellen (APT)
 - **Webhosting:** Kunden, Tarife und Abonnements mit eigenem Systembenutzer, Limits, Firewall-Regeln und Quota; Websites mit eigenem PHP-FPM-Pool; nginx, Apache oder beides; mehrere PHP-Versionen; SFTP im Chroot; App-Katalog (WordPress, Roundcube); Zertifikate per ACME (certbot, acme.sh, lego, auch mit External Account Binding); DNS-Zonen bei Cloudflare, Hetzner, INWX, deSEC oder per RFC 2136
 - **Mail:** Domains, Postfächer mit Quota, Aliase, Weiterleitungen mit SRS, Abwesenheitsnotizen, DKIM, MTA-STS; Postfix oder Exim, Dovecot, Rspamd oder SpamAssassin, ClamAV, Unbound
 - **Datenbanken und Caches:** MariaDB, MySQL 8.4 LTS, PostgreSQL, MongoDB; Redis, Valkey, Memcached
