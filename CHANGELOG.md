@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0 – 2026-12-27
+
+- **Sandbox for PHP-FPM and nginx, on by default.** A read-only system for the service, no new privileges, limited
+  capabilities. Three levels: on, immutable (also `chattr +i` on every managed file, with
+  `zervasd immutable release|restore|status` and an apt hook) and off. Existing servers get it on their next apply of
+  the PHP or nginx module; the plan shows the change. See [docs/security.md](docs/security.md).
+- PHP `mail()` goes through msmtp to the local mail server when the sandbox is on.
+- **Mail limit per subscription** (`mail_per_hour` on plans and subscriptions, default 200 per hour, 0 = no limit),
+  counted by a source address that nftables enforces.
+- Security advisor: SBX-01 (nginx) can be fixed with one click, new SBX-02 for PHP-FPM.
+- Fixes from user testing: module configuration shows the same update count as the menu; taking over a server shows a
+  spinner while it works and marks the last step as done; "Take over server" leaves the menu once done; Disconnect
+  works on the first click; list fields (for example admin IP addresses) accept line breaks while typing.
+
 ## 1.0.1 – 2026-12-25
 
 - The hosting panel API is part of Enterprise: without an Enterprise license the app no longer creates API clients,

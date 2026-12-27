@@ -26,6 +26,29 @@ Zervas is built so that a server managed with it has **no new attack surface**: 
 - Third-party software comes from the distribution, the vendor's signed repository, or an upstream release pinned by
   version and checksum (container images by digest).
 
+## Web services in a sandbox
+
+Since 1.1.0 PHP-FPM and nginx run in a systemd sandbox by default (setting `sandbox.level` in the PHP and nginx
+modules):
+
+- **on** (default): the service sees a read-only system (`ProtectSystem=strict`) and may write only where it has to
+  (site directories, sessions, sockets, logs, paths you add). `NoNewPrivileges` stops it from gaining rights through
+  sudo or setuid programs, and it keeps only the capabilities it needs. Code injected through a website cannot change
+  the system or reach other subscriptions.
+- **immutable**: on, plus every file Zervas manages for the module gets the immutable flag (`chattr +i`). Zervas
+  clears and sets it around its own changes, and an apt hook releases it while packages are installed. When you work
+  on the server without Zervas, run `sudo zervasd immutable release` first; `sudo zervasd immutable restore` or the
+  next apply sets it again. `sudo zervasd immutable status` lists the files.
+- **off**: no sandbox, at your own risk.
+
+On hosts where systemd cannot set up namespaces (some containers) the sandbox stays off by itself, and the security
+advisor reports it (SBX-01 nginx, SBX-02 PHP). In the sandbox, PHP `mail()` sends through msmtp to a mail server on
+127.0.0.1 port 25, which the mail module provides.
+
+Mail that websites send counts against a limit per subscription (`mail_per_hour`, default 200): each subscription
+sends from its own loopback address, enforced by nftables, and Rspamd or Exim count per address. Fake sender
+addresses do not get around it.
+
 ## Changes
 
 - Every change is computed as a **plan** and shown with a diff before anything is applied.

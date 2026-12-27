@@ -136,6 +136,7 @@ The complete list is in [docs/modules.md](docs/modules.md).
 <details>
 <summary><b>Security</b></summary>
 
+- **Sandbox for PHP and nginx**, on by default: a hacked WordPress sees a read-only system, cannot gain root through sudo or setuid programs and cannot reach other customers; optionally every managed file is immutable
 - **Security advisor**: SSH, firewall, intrusion prevention, kernels, updates and services with the actual value, a one-click fix or a documented exception
 - **CVE matching** of installed packages and of packages inside local Docker images against the Debian Security Tracker or Canonical OVAL data, with CVSS, EPSS and CISA KEV
 - **SSH hardening** (keys only, no weak algorithms) and **firewall** changes revert after 120 seconds unless a new connection confirms them
